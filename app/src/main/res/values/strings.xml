@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline Quest</string>
+    <string name="accessibility_service_label">Offline Quest App Blocker</string>
+    <string name="accessibility_service_description">Detects when a restricted app is opened during a Focus Session or Schedule so Leafy can help you stay offline. No screen content or personal data is ever read or collected.</string>
+</resources>

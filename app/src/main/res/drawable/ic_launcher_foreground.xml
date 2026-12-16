@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cozy sage leaf + capybara silhouette -->
+    <path
+        android:fillColor="#4A7C59"
+        android:pathData="M54,20 C68,20 76,32 76,42 C76,52 66,58 54,58 C42,58 32,52 32,42 C32,32 40,20 54,20 Z" />
+    <path
+        android:fillColor="#C68B59"
+        android:pathData="M34,62 C34,48 44,44 54,44 C64,44 74,48 74,62 C74,76 66,82 54,82 C42,82 34,76 34,62 Z" />
+    <path
+        android:fillColor="#52B788"
+        android:pathData="M54,26 C58,18 68,16 70,22 C72,28 62,32 54,30 Z" />
+</vector>
